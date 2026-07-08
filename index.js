@@ -52,7 +52,7 @@
 
 // ------------------------------------------------------------------------------------------
 function setTimeoutPromisified(duration){
-  return new Promise(function(reolve){
+  return new Promise(function(resolve){
     setTimeout(resolve, duration);
   });
 }
@@ -67,3 +67,4 @@ console.log("bye");
 }
 
 solve();
+console.log("I am outside of the function");
